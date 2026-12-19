@@ -1,0 +1,150 @@
+RESUMEN DE CONSULTAS SQL: CARTERA CREDISUR (CORTE OCTUBRE 2026)
+
+Consulta 1: Resumen general de cartera
+--------------------------------------
+ total_creditos  monto_desembolsado_soles  cartera_activa_soles  saldo_en_riesgo_soles  perdida_estimada_soles  mora_30_ponderada_saldo_pct  mora_30_por_creditos_pct  tasa_castigo_creditos_pct  tasa_castigo_saldo_pct  score_promedio
+          17859               262752000.0           96371112.16            24268448.68             15764840.43                         9.24                      8.75                       3.44                    3.62           644.6
+
+Consulta 2: Morosidad y monto en riesgo por producto y plazo
+------------------------------------------------------------
+       producto  plazo_meses  creditos  monto_desembolsado_soles  saldo_en_riesgo_soles  mora_30_creditos_pct  mora_30_saldo_pct  perdida_estimada_soles
+   Capital MYPE            6      1244                 6852800.0              525765.93                  9.08               7.67               329835.88
+   Capital MYPE           12      2238                22339800.0             2359271.85                  9.16              10.56              1467296.33
+   Capital MYPE           18      1679                23627000.0             2374546.78                  8.64              10.05              1485646.21
+   Capital MYPE           24      1245                22185500.0             1729703.72                  6.99               7.80              1089036.34
+   Capital MYPE           36       441                10370400.0              901923.89                  7.71               8.70               592966.37
+Compra de deuda           12       481                 5042900.0              276600.23                  4.37               5.48               195001.22
+Compra de deuda           18       756                11073900.0              789087.89                  5.95               7.13               550567.01
+Compra de deuda           24       931                17175600.0              929007.80                  4.62               5.41               659097.92
+Compra de deuda           36       648                15467600.0              645324.12                  3.55               4.17               557987.17
+  Consumo libre            6       771                 4164600.0              311615.27                  9.21               7.48               186255.29
+  Consumo libre           12      1487                14897000.0             1484850.79                  8.81               9.97               931396.16
+  Consumo libre           18      1435                19686900.0             1885013.10                  8.92               9.57              1153328.67
+  Consumo libre           24      1734                28100000.0             4507748.58                 15.40              16.04              2863410.76
+  Consumo libre           36      1187                24026500.0             3441963.37                 14.49              14.33              2225553.70
+      Vehicular           18       181                 2949600.0              317014.07                  8.84              10.75               209839.15
+      Vehicular           24       570                11983800.0              628535.33                  4.74               5.24               420980.12
+      Vehicular           36       831                22808100.0             1160475.96                  4.21               5.09               846642.13
+
+Consulta 3: Evolucion trimestral de desembolsos y tasa de mora por canal de colocacion
+--------------------------------------------------------------------------------------
+trimestre         canal_colocacion  creditos  monto_desembolsado_soles  mora_30_creditos_pct  mora_30_saldo_pct  variacion_pp_vs_trim_ant
+  2024-T1                  Agencia       671                10007400.0                  8.64               9.90                       NaN
+  2024-T2                  Agencia       697                10673100.0                  7.75               8.50                     -0.89
+  2024-T3                  Agencia       671                 9669400.0                  7.75               8.75                      0.00
+  2024-T4                  Agencia       740                10847400.0                  5.81               6.54                     -1.94
+  2025-T1                  Agencia       716                10215600.0                 11.31              10.97                      5.50
+  2025-T2                  Agencia       688                10068600.0                  7.99               7.82                     -3.32
+  2025-T3                  Agencia       749                10831700.0                  9.08               8.81                      1.09
+  2025-T4                  Agencia       658                 9679900.0                  7.14               7.86                     -1.94
+  2026-T1                  Agencia       690                 9944600.0                  7.68               7.57                      0.54
+  2026-T2                  Agencia       659                 9568600.0                  8.50               9.25                      0.82
+  2026-T3                  Agencia       709                10802900.0                  7.76               9.43                     -0.74
+  2026-T4                  Agencia       231                 3406500.0                  3.03               4.02                     -4.73
+  2024-T1              App digital       451                 6436500.0                  7.32               8.93                       NaN
+  2024-T2              App digital       488                 7280700.0                  7.58               8.00                      0.26
+  2024-T3              App digital       486                 7827300.0                  6.79               7.83                     -0.79
+  2024-T4              App digital       482                 7418400.0                  7.88               7.68                      1.09
+  2025-T1              App digital       472                 6729100.0                  7.20               6.96                     -0.68
+  2025-T2              App digital       502                 7352100.0                  7.97               8.00                      0.77
+  2025-T3              App digital       500                 6967500.0                  8.40              10.01                      0.43
+  2025-T4              App digital       463                 6692300.0                  7.13               7.66                     -1.27
+  2026-T1              App digital       464                 6754200.0                  7.97              10.08                      0.84
+  2026-T2              App digital       513                 7624700.0                  7.99               7.60                      0.02
+  2026-T3              App digital       507                 7457600.0                  3.35               3.20                     -4.64
+  2026-T4              App digital       156                 2022300.0                  3.21               4.95                     -0.14
+  2024-T1 Fuerza de ventas externa       391                 5658000.0                  7.67               6.95                       NaN
+  2024-T2 Fuerza de ventas externa       404                 5959500.0                  9.16              10.54                      1.49
+  2024-T3 Fuerza de ventas externa       390                 5681600.0                  8.46               8.86                     -0.70
+  2024-T4 Fuerza de ventas externa       395                 6229700.0                  7.34               7.15                     -1.12
+  2025-T1 Fuerza de ventas externa       425                 6189800.0                  9.18              10.15                      1.84
+  2025-T2 Fuerza de ventas externa       387                 5780100.0                  9.30              10.91                      0.12
+  2025-T3 Fuerza de ventas externa       395                 5596100.0                 22.03              21.97                     12.73
+  2025-T4 Fuerza de ventas externa       373                 5329300.0                 17.43              18.81                     -4.60
+  2026-T1 Fuerza de ventas externa       413                 6088300.0                 19.37              19.31                      1.94
+  2026-T2 Fuerza de ventas externa       386                 5941100.0                 15.03              15.14                     -4.34
+  2026-T3 Fuerza de ventas externa       407                 5899900.0                 11.55              10.76                     -3.48
+  2026-T4 Fuerza de ventas externa       130                 2120200.0                  2.31               0.93                     -9.24
+
+Consulta 4: Matriz de riesgo cruzada tramo_score vs tramo_dti
+-------------------------------------------------------------
+tramo_score tramo_dti  creditos  share_creditos_pct  monto_desembolsado_soles  saldo_en_riesgo_soles  mora_30_pct  share_casos_mora_pct
+       <550      <25%       432                2.42                 4087600.0              347913.44         9.03                  2.50
+       <550    25-35%       717                4.01                 9908200.0             1291131.65        13.11                  6.01
+       <550    35-45%       679                3.80                11019200.0             3269909.20        32.55                 14.14
+       <550      >45%       411                2.30                 8361300.0             4158179.07        60.83                 15.99
+    550-619      <25%      1274                7.13                13206100.0              369831.89         3.45                  2.82
+    550-619    25-35%      1555                8.71                23585600.0             1328788.79         5.98                  5.95
+    550-619    35-45%      1172                6.56                21340900.0             4041455.92        20.73                 15.55
+    550-619      >45%       575                3.22                11891000.0             5526465.20        52.87                 19.45
+    620-699      <25%      2817               15.77                29793900.0              777867.87         2.38                  4.29
+    620-699    25-35%      2517               14.09                38719200.0             1221099.32         3.38                  5.44
+    620-699    35-45%       996                5.58                18461100.0              829624.76         4.82                  3.07
+    620-699      >45%       159                0.89                 3362500.0              158571.29         5.66                  0.58
+       700+      <25%      1974               11.05                22702500.0              173913.42         0.91                  1.15
+       700+    25-35%      1818               10.18                30425200.0              475973.22         1.71                  1.98
+       700+    35-45%       654                3.66                13143100.0              260872.37         2.29                  0.96
+       700+      >45%       109                0.61                 2744600.0               36851.27         1.83                  0.13
+
+Consulta 5: Analisis de cosechas (vintage) con atraso > 30 dias por trimestre y mes de maduracion
+-------------------------------------------------------------------------------------------------
+cohorte_trimestre  creditos_cohorte  mes_1_pct  mes_2_pct  mes_3_pct  mes_4_pct  mes_5_pct  mes_6_pct
+          2024-T1              1513       0.20       0.79       2.51       5.02       7.14       8.00
+          2024-T2              1589       0.06       0.94       2.52       5.10       6.54       8.06
+          2024-T3              1547       0.19       0.97       2.20       4.14       6.27       7.63
+          2024-T4              1617       0.06       0.49       1.86       3.09       5.26       6.80
+          2025-T1              1613       0.25       1.24       2.91       5.39       7.75       9.55
+          2025-T2              1577       0.00       0.63       1.78       4.57       6.40       8.31
+          2025-T3              1644       0.30       2.55       6.14       9.67      11.25      11.98
+          2025-T4              1494       0.47       2.68       5.42       7.36       8.90       9.71
+          2026-T1              1567       0.32       2.62       5.74       8.04       9.83      10.85
+          2026-T2              1558       0.39       2.18       4.81       7.25       8.82      10.09
+          2026-T3              1623       0.31       1.91       5.08        NaN        NaN        NaN
+          2026-T4               517       0.19        NaN        NaN        NaN        NaN        NaN
+
+Consulta 6: Concentracion de riesgo por region y tipo de ingreso
+----------------------------------------------------------------
+     region         tipo_ingreso  creditos  monto_desembolsado_soles  saldo_en_riesgo_soles  mora_30_creditos_pct  perdida_estimada_soles  share_riesgo_pct
+       Lima          Dependiente      3367                51278900.0             3847168.23                  6.44              2492497.51             15.85
+       Lima        MYPE informal      2223                24539800.0             3393133.74                 11.61              2185119.40             13.98
+       Lima Independiente formal      1802                30862300.0             1703022.70                  5.38              1150480.61              7.02
+La Libertad        MYPE informal       663                 7852200.0             1588019.59                 17.04              1050865.55              6.54
+      Piura        MYPE informal       614                 6977400.0             1325814.42                 16.45               815231.93              5.46
+   Arequipa        MYPE informal       780                 9057400.0             1304076.73                 12.05               823684.02              5.37
+La Libertad          Dependiente       976                14519500.0             1299417.25                  7.89               807052.47              5.35
+      Cusco        MYPE informal       520                 5857600.0              949370.48                 15.96               598308.69              3.91
+      Cusco          Dependiente       763                11914800.0              909714.54                  7.08               577147.04              3.75
+      Piura Independiente formal       449                 8265800.0              890246.05                 10.24               561934.07              3.67
+      Piura          Dependiente       825                13324600.0              867645.61                  6.18               569797.88              3.58
+   Arequipa          Dependiente      1122                17033100.0              864983.05                  4.81               608608.41              3.56
+ Lambayeque          Dependiente       545                 8189700.0              742576.71                  7.89               450280.87              3.06
+   Arequipa Independiente formal       588                11091600.0              728860.01                  5.95               428151.91              3.00
+ Lambayeque        MYPE informal       369                 4447200.0              703077.94                 14.63               413282.11              2.90
+La Libertad Independiente formal       481                 8866300.0              659994.47                  7.28               458013.28              2.72
+      Junín        MYPE informal       315                 4141200.0              639717.08                 14.29               466264.77              2.64
+      Junín          Dependiente       501                 7434300.0              585077.02                  7.39               406059.97              2.41
+      Cusco Independiente formal       402                 7247400.0              543873.76                  7.46               381454.66              2.24
+ Lambayeque Independiente formal       291                 5216700.0              485953.65                  8.25               343386.41              2.00
+      Junín Independiente formal       263                 4634200.0              236705.65                  5.70               177218.87              0.98
+
+Consulta 7: Comparacion de TEA cobrada frente a perdida estimada por segmento de score
+--------------------------------------------------------------------------------------
+tramo_score  creditos  tea_promedio_pct  tea_ponderada_pct  mora_30_creditos_pct  perdida_sobre_desembolso_pct  perdida_estimada_soles  margen_tasa_vs_perdida_pp
+       <550      2239             35.81              34.77                 26.98                         16.81              5609298.38                      19.00
+    550-619      4576             31.97              30.92                 14.95                         10.12              7085348.17                      21.85
+    620-699      6489             28.92              27.86                  3.22                          2.46              2222018.99                      26.46
+       700+      4555             25.14              24.18                  1.45                          1.23               848174.89                      23.91
+
+Consulta 8: Top 10 segmentos (producto, canal, tramo de score) con mayor perdida acumulada
+------------------------------------------------------------------------------------------
+ puesto      producto         canal_colocacion tramo_score  creditos  monto_desembolsado_soles  mora_30_creditos_pct  saldo_en_riesgo_soles  perdida_acumulada_soles  share_perdida_pct
+      1 Consumo libre                  Agencia     550-619       676                 9920300.0                 20.86             2166073.14               1362736.13               8.64
+      2 Consumo libre Fuerza de ventas externa     550-619       399                 5720100.0                 28.07             1732192.81               1046237.82               6.64
+      3  Capital MYPE                  Agencia     550-619       800                10615600.0                 11.88             1514976.33                895394.44               5.68
+      4 Consumo libre                  Agencia        <550       297                 4417600.0                 32.32             1450023.72                888592.02               5.64
+      5 Consumo libre Fuerza de ventas externa        <550       197                 2925300.0                 44.67             1313347.67                826994.97               5.25
+      6  Capital MYPE                  Agencia        <550       480                 6031500.0                 23.54             1386498.24                824217.95               5.23
+      7 Consumo libre              App digital     550-619       514                 7365800.0                 16.15             1312277.82                800746.27               5.08
+      8  Capital MYPE Fuerza de ventas externa     550-619       482                 5803600.0                 17.84             1173911.55                748947.69               4.75
+      9  Capital MYPE              App digital     550-619       588                 7551700.0                 12.59             1103270.83                687911.94               4.36
+     10  Capital MYPE              App digital        <550       326                 4173500.0                 21.78              987598.28                644685.81               4.09

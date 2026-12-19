@@ -1,0 +1,60 @@
+{
+  "fecha_corte": "2026-10-31",
+  "reglas_perdida_estimada_sobre_saldo": {
+    "Vigente al día": 0.01,
+    "Mora leve 1-30d": 0.05,
+    "Mora 31-90d": 0.45,
+    "Castigado >90d": 0.85,
+    "Cancelado": 0.0
+  },
+  "clientes": {
+    "filas_iniciales": 14000,
+    "duplicados_eliminados": 0,
+    "regiones_normalizadas": 1120,
+    "registros_fuera_de_rango_eliminados": 56,
+    "detalle_fuera_de_rango": {
+      "edad_invalida": 28,
+      "score_invalido": 28
+    },
+    "nulos_imputados": {
+      "ingreso_mensual": 347,
+      "antiguedad_laboral_meses": 350,
+      "metodo": "Mediana por tipo_ingreso (reduce sesgo por ingresos extremos en MYPE e independientes)",
+      "medianas_ingreso_soles": {
+        "Dependiente": 3204.22,
+        "Independiente formal": 3679.72,
+        "MYPE informal": 2330.8
+      },
+      "medianas_antiguedad_meses": {
+        "Dependiente": 45,
+        "Independiente formal": 36,
+        "MYPE informal": 24
+      }
+    },
+    "filas_finales": 13944,
+    "tasa_retencion_pct": 99.6
+  },
+  "prestamos": {
+    "filas_iniciales": 18360,
+    "duplicados_eliminados": 360,
+    "fechas_estandarizadas_desde_dmy": 5078,
+    "registros_eliminados": 141,
+    "detalle_eliminados": {
+      "monto_no_positivo": 72,
+      "cliente_descartado_por_calidad": 69
+    },
+    "filas_finales": 17859,
+    "tasa_retencion_pct": 97.27
+  },
+  "seguimiento_cosechas": {
+    "filas_iniciales": 97258,
+    "duplicados_eliminados": 0,
+    "registros_huerfanos_o_invalidos_eliminados": 765,
+    "filas_finales": 96493,
+    "tasa_retencion_pct": 99.21
+  },
+  "base_sqlite": {
+    "archivo": "datos/procesados/cartera_credisur.db",
+    "peso_mb": 11.74
+  }
+}
